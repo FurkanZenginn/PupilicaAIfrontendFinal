@@ -1,0 +1,224 @@
+{
+  "cases": [
+    {
+      "id": "case_001",
+      "title": "Akut Miyokard İnfarktüsü",
+      "description": "45 yaşında erkek hasta, ani başlayan şiddetli göğüs ağrısı ile acil servise başvurdu. Ağrı sıkıştırıcı tarzda, sol kola yayılım gösteriyor.",
+      "departmentId": "cardiology",
+      "difficulty": "Advanced",
+      "estimatedTime": 25,
+      "symptoms": [
+        "Şiddetli göğüs ağrısı (8/10)",
+        "Sol kola yayılan ağrı",
+        "Nefes darlığı",
+        "Terleme",
+        "Bulantı",
+        "Huzursuzluk"
+      ],
+      "patientInfo": {
+        "age": 45,
+        "gender": "Male",
+        "medicalHistory": [
+          "Hipertansiyon (5 yıl)",
+          "Tip 2 Diyabet (3 yıl)",
+          "Hiperlipidemi (2 yıl)",
+          "Sigara kullanımı (20 yıl, 1 paket/gün)"
+        ],
+        "currentMedications": [
+          "Metformin 500mg 2x1",
+          "Ramipril 5mg 1x1",
+          "Atorvastatin 20mg 1x1"
+        ]
+      },
+      "diagnosticTests": [
+        {
+          "name": "EKG",
+          "result": "ST elevasyonu V2-V6 derivasyonlarında",
+          "normalRange": "Normal sinüs ritmi"
+        },
+        {
+          "name": "Troponin I",
+          "result": "15.2 ng/mL",
+          "normalRange": "< 0.04 ng/mL"
+        },
+        {
+          "name": "CK-MB",
+          "result": "45 ng/mL",
+          "normalRange": "< 6.3 ng/mL"
+        }
+      ],
+      "vitalSigns": {
+        "bloodPressure": "160/95 mmHg",
+        "heartRate": "110 bpm",
+        "temperature": "37.2°C",
+        "oxygenSaturation": "94%"
+      },
+      "correctDiagnosis": "STEMI (ST Elevasyonlu Miyokard İnfarktüsü)",
+      "differentialDiagnosis": [
+        "Unstabil angina",
+        "Pulmoner emboli",
+        "Aort diseksiyonu",
+        "Perikardiyit"
+      ],
+      "treatment": [
+        "Acil primer PCI",
+        "Çift antiplatelet tedavi",
+        "Statin tedavi",
+        "ACE inhibitörü",
+        "Beta bloker"
+      ],
+      "learningPoints": [
+        "Erken tanının önemi",
+        "EKG bulgularının doğru yorumlanması",
+        "Reperfüzyon tedavisi endikasyonları",
+        "Zaman faktörünün kritik rolü"
+      ]
+    },
+    {
+      "id": "case_002", 
+      "title": "Diyabetik Ketoasidoz",
+      "description": "22 yaşında kadın hasta, son 2 gündür artan bulantı, kusma ve karın ağrısı şikayetleri ile acil servise getirildi.",
+      "departmentId": "endocrinology",
+      "difficulty": "Intermediate",
+      "estimatedTime": 20,
+      "symptoms": [
+        "Bulantı ve kusma",
+        "Karın ağrısı",
+        "Hızlı nefes alma",
+        "Ağızda meyve kokusu",
+        "Halsizlik",
+        "Bilinç bulanıklığı"
+      ],
+      "patientInfo": {
+        "age": 22,
+        "gender": "Female",
+        "medicalHistory": [
+          "Tip 1 Diyabet (5 yıl)",
+          "Hipotiroidizm (2 yıl)"
+        ],
+        "currentMedications": [
+          "İnsülin glargine 20 ünite/gün",
+          "İnsülin aspart öğünlerde",
+          "Levothyroxine 50 mcg/gün"
+        ]
+      },
+      "diagnosticTests": [
+        {
+          "name": "Kan şekeri",
+          "result": "485 mg/dL",
+          "normalRange": "70-140 mg/dL"
+        },
+        {
+          "name": "Kan ketonları",
+          "result": "4.2 mmol/L",
+          "normalRange": "< 0.6 mmol/L"
+        },
+        {
+          "name": "Arteriyel kan gazı pH",
+          "result": "7.18",
+          "normalRange": "7.35-7.45"
+        },
+        {
+          "name": "HbA1c",
+          "result": "11.2%",
+          "normalRange": "< 7%"
+        }
+      ],
+      "vitalSigns": {
+        "bloodPressure": "95/60 mmHg",
+        "heartRate": "125 bpm",
+        "temperature": "36.8°C",
+        "oxygenSaturation": "97%"
+      },
+      "correctDiagnosis": "Diyabetik Ketoasidoz (DKA)",
+      "differentialDiagnosis": [
+        "Gastroenterit",
+        "Akut pankreatit",
+        "Sepsis",
+        "İlaç intoksikasyonu"
+      ],
+      "treatment": [
+        "IV sıvı resüsitasyonu",
+        "İnsülin infüzyonu",
+        "Elektrolit replasmanı",
+        "Altta yatan nedenin araştırılması"
+      ],
+      "learningPoints": [
+        "DKA tanı kriterleri",
+        "İnsülin tedavi protokolleri",
+        "Elektrolit dengesizliklerinin yönetimi",
+        "Komplikasyonların önlenmesi"
+      ]
+    },
+    {
+      "id": "case_003",
+      "title": "Astım Akut Atak",
+      "description": "28 yaşında erkek hasta, son 6 saattir artan nefes darlığı, öksürük ve göğüste sıkışma hissi ile başvurdu.",
+      "departmentId": "pulmonology", 
+      "difficulty": "Beginner",
+      "estimatedTime": 15,
+      "symptoms": [
+        "Nefes darlığı",
+        "Hırıltılı solunum (wheezing)",
+        "Öksürük",
+        "Göğüste sıkışma hissi",
+        "Huzursuzluk"
+      ],
+      "patientInfo": {
+        "age": 28,
+        "gender": "Male",
+        "medicalHistory": [
+          "Astım (çocukluktan beri)",
+          "Alerjik rinit",
+          "Ezcema"
+        ],
+        "currentMedications": [
+          "Salbutamol inhaler (ihtiyaç halinde)",
+          "Beklometazon inhaler 2x2 puff/gün"
+        ]
+      },
+      "diagnosticTests": [
+        {
+          "name": "Peak Flow",
+          "result": "200 L/dk",
+          "normalRange": "450-550 L/dk (tahmin edilen)"
+        },
+        {
+          "name": "SpO2",
+          "result": "91%",
+          "normalRange": "> 95%"
+        },
+        {
+          "name": "Akciğer Grafisi",
+          "result": "Hiperinflasyon, normal kalp silüeti",
+          "normalRange": "Normal akciğer parankimi"
+        }
+      ],
+      "vitalSigns": {
+        "bloodPressure": "130/85 mmHg",
+        "heartRate": "105 bpm",
+        "temperature": "36.7°C",
+        "oxygenSaturation": "91%"
+      },
+      "correctDiagnosis": "Astım Akut Atağı (Orta Şiddetli)",
+      "differentialDiagnosis": [
+        "KOAH alevlenmesi",
+        "Pulmoner emboli",
+        "Pnömoni",
+        "Kalp yetmezliği"
+      ],
+      "treatment": [
+        "Nebülizer salbutamol",
+        "Sistemik kortikosteroid",
+        "Oksijen desteği",
+        "Tetik faktörlerin belirlenmesi"
+      ],
+      "learningPoints": [
+        "Astım şiddet değerlendirmesi",
+        "Bronkodilatör tedavi protokolleri",
+        "Tetik faktörlerin önemi",
+        "Taburculuk kriterleri"
+      ]
+    }
+  ]
+}

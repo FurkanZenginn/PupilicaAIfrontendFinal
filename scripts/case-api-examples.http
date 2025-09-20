@@ -1,0 +1,87 @@
+# Case API Examples
+# Bu dosyayı REST Client extension'ı ile kullanabilirsin
+
+### 1. Vaka Ekleme
+POST http://192.168.1.110:3001/api/v1/cases
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "title": "Akut Miyokard İnfarktüsü",
+  "description": "45 yaşında erkek hasta, şiddetli göğüs ağrısı",
+  "departmentId": "cardiology",
+  "difficulty": "Advanced",
+  "estimatedTime": 25,
+  "symptoms": [
+    "Şiddetli göğüs ağrısı (8/10)",
+    "Sol kola yayılan ağrı",
+    "Nefes darlığı",
+    "Terleme",
+    "Bulantı"
+  ],
+  "patientInfo": {
+    "age": 45,
+    "gender": "Male",
+    "medicalHistory": [
+      "Hipertansiyon (5 yıl)",
+      "Tip 2 Diyabet (3 yıl)"
+    ],
+    "currentMedications": [
+      "Metformin 500mg 2x1",
+      "Ramipril 5mg 1x1"
+    ]
+  },
+  "diagnosticTests": [
+    {
+      "name": "EKG",
+      "result": "ST elevasyonu V2-V6",
+      "normalRange": "Normal sinüs ritmi"
+    }
+  ]
+}
+
+### 2. Vakaları Listele
+GET http://192.168.1.110:3001/api/v1/cases
+Authorization: Bearer {{auth_token}}
+
+### 3. Departman Bazında Vakalar
+GET http://192.168.1.110:3001/api/v1/cases/department/cardiology
+Authorization: Bearer {{auth_token}}
+
+### 4. Vaka Detayı
+GET http://192.168.1.110:3001/api/v1/cases/case_001
+Authorization: Bearer {{auth_token}}
+
+### 5. Vaka Güncelle
+PUT http://192.168.1.110:3001/api/v1/cases/case_001
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "title": "Güncellenmiş Vaka Başlığı",
+  "difficulty": "Intermediate"
+}
+
+### 6. Vaka Sil
+DELETE http://192.168.1.110:3001/api/v1/cases/case_001
+Authorization: Bearer {{auth_token}}
+
+### 7. Bulk Import (Çoklu Vaka Ekleme)
+POST http://192.168.1.110:3001/api/v1/cases/bulk-import
+Content-Type: application/json
+Authorization: Bearer {{auth_token}}
+
+{
+  "cases": [
+    {
+      "title": "Vaka 1",
+      "departmentId": "cardiology",
+      "difficulty": "Beginner"
+    },
+    {
+      "title": "Vaka 2", 
+      "departmentId": "neurology",
+      "difficulty": "Advanced"
+    }
+  ]
+}
